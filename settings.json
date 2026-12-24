@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": rongamerz6555.aternos.me
-    "port": 26977
+    "ip": "rongamerz6555.aternos.me",
+    "port": 26977,
     "version": "",
     "try-creative": false
   },
